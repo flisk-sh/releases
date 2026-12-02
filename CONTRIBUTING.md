@@ -2,7 +2,14 @@
 
 ## Set up and verify
 
-Install Node.js and run `node --test tests/*.test.mjs` for automation changes. To verify release binaries, download the assets and their published checksum manifest into one directory, then run `sha256sum -c checksums.txt` if the manifest is named `checksums.txt`.
+Install Node.js and run `node --test tests/*.test.mjs` for automation changes. To verify release binaries, use the assets on the [latest release](https://github.com/flisk-sh/releases/releases/latest). The manifest is always named `checksums.txt`. Download it and the binaries you want into one directory, then check them:
+
+```bash
+base=https://github.com/flisk-sh/releases/releases/latest/download
+curl -fsSLO "$base/checksums.txt"
+curl -fsSLO "$base/flisk-linux-amd64"   # or another binary from the release
+sha256sum -c checksums.txt --ignore-missing   # macOS: shasum -a 256 -c checksums.txt --ignore-missing
+```
 
 ## Submit a change
 
