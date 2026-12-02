@@ -80,3 +80,5 @@ docker compose run --rm flisk flisk project --yes
 Example repo:
 
 https://github.com/flisk-sh/flisk-docker-compose-example
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and verification.
