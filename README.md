@@ -2,9 +2,9 @@
 
 This repository is the release channel for prebuilt `flisk` binaries. It holds no source code, only release assets.
 
-The binaries are compiled from the open-source, MIT-licensed **[flisk-sh/flisk](https://github.com/flisk-sh/flisk)**. The source code, docs, and issue tracker all live there. GitHub's automatic "Source code" downloads on this repository's releases contain only this README and the license, so get the source from [flisk-sh/flisk](https://github.com/flisk-sh/flisk) instead.
+The binaries are compiled from the open-source, MIT-licensed **[flisk-sh/flisk-cli](https://github.com/flisk-sh/flisk-cli)**. The source code, docs, and issue tracker all live there. GitHub's automatic "Source code" downloads on this repository's releases contain only this README and the license, so get the source from [flisk-sh/flisk-cli](https://github.com/flisk-sh/flisk-cli) instead.
 
-⭐ If Flisk saves you time, please [star flisk](https://github.com/flisk-sh/flisk/stargazers).
+⭐ If Flisk saves you time, please [star flisk](https://github.com/flisk-sh/flisk-cli/stargazers).
 
 ## Install
 
@@ -23,7 +23,7 @@ flisk runtime --check-assets
 flisk doctor
 ```
 
-Native Windows supports CLI inspection only. `flisk doctor` explains that running a landscape requires Ubuntu in WSL2; use the [WSL2 setup guide](https://github.com/flisk-sh/flisk/blob/main/docs/wsl2.md) for `flisk project` and `flisk up`. Windows ARM64 is not supported.
+Native Windows supports CLI inspection only. `flisk doctor` explains that running a landscape requires Ubuntu in WSL2; use the [WSL2 setup guide](https://github.com/flisk-sh/flisk-cli/blob/main/docs/wsl2.md) for `flisk project` and `flisk up`. Windows ARM64 is not supported.
 
 Or install from npm instead:
 
