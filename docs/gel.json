@@ -84,7 +84,9 @@
     "shared-legal-pages": "report",
     "third-party-hosts": "report",
     "crawl-loop": "report",
-    "redundant-npm-install": "report"
+    "redundant-npm-install": "report",
+    "said-untested": "report",
+    "browser-tests-run": "report"
   },
   "status": "production",
   "owner": "@odykyi"
